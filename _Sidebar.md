@@ -1,7 +1,7 @@
 ***
 ### General
 ***
-[Main](https://github.com/LeJuiceBOX/love2d-platformer/wiki)
++ [Main](https://github.com/LeJuiceBOX/love2d-platformer/wiki)
 ***
 ### Core/Classes
 ***
