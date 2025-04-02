@@ -1,6 +1,7 @@
 
 ***
 ### Core/Classes
-* [signals.lua](https://github.com/LeJuiceBOX/love2d-platformer/wiki/signals.lua)
-* HashTreeObject
+***
++ [signals.lua](https://github.com/LeJuiceBOX/love2d-platformer/wiki/signals.lua)
++ HashTreeObject
 ***
