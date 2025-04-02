@@ -1,6 +1,6 @@
 
 ***
 # Classes
-> Class
-> Class
+* HashTree
+* HashTreeObject
 ***
